@@ -1,0 +1,8 @@
+{
+  "result": {
+    "success": true,
+    "psnr_enh": 24.83868856460829,
+    "time_spent": 27.04098105430603,
+    "peak_gpu_memory_gb": 0.7931737899780273
+  }
+}

@@ -1,0 +1,33 @@
+# Project-local Python
+/.python/
+/.venv/
+/.venv_raev/
+/trash/
+/results/
+
+# VS Code
+/.vscode/
+*.code-workspace
+/.vscode-test/
+/.vscode-test-web/
+/.history/
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Python test and build artifacts
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+build/
+dist/
+*.egg-info/
+.eggs/
+
+/experiments
